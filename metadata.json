@@ -1,0 +1,6 @@
+{
+  "name": "EXAMIFY",
+  "description": "Online Examination and Assessment Platform for colleges, training institutes, and organizations with secure server-side evaluation, versioned exams, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

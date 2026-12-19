@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-exam-bg: #F5F8FC;
+  --color-exam-surface: #FFFFFF;
+  --color-exam-primary: #3776B5;
+  --color-exam-primary-dark: #2B5E92;
+  --color-exam-secondary: #DCEBFA;
+  --color-exam-accent: #F1C46B;
+  --color-exam-text: #213B58;
+  --color-exam-muted: #556C86;
+  --color-exam-border: #D9E4F0;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F5F8FC;
+    color: #213B58;
+    scroll-behavior: smooth;
+  }
+
+  button,
+  [role="button"],
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #3776B5;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth hairline scrollbars for question navigator and tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD8E6;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB1C9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
